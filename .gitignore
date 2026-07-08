@@ -1,0 +1,12 @@
+# Bỏ qua môi trường ảo 
+.venv/
+__pycache__/
+
+# Bỏ qua các thư mục chứa ảnh rác và backup
+System_Backups/
+Xuat_File_*/
+
+# TUYỆT ĐỐI KHÔNG ĐẨY KHÓA BÍ MẬT LÊN MẠNG
+*.pem
+Client_Data/*.pem
+Server_Data/*.pem
